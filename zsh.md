@@ -32,7 +32,8 @@ The installation of a  zsh plugins with ohmyzsh is done in two steps:
 cd $ZSH_CUSTOM/plugins
 git clone https://github.com/bilelmoussaoui/flatpak-zsh-completion flatpak
 ```
-2. Add plugin `flatpak` to the plugin array in the `.zshrc```
+2. Add plugin `flatpak` to the plugin array in the `.zshrc`
+```
 plugins+=(flatpak)
 ```
 
