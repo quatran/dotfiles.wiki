@@ -21,7 +21,7 @@ sh install.sh
 ## zsh plugins
 
 The installation of a  zsh plugins with ohmyzsh is done in two steps:
-1. Clone the plugin into the plugin folder. Usually it is `~/.oh-my-zsh/custom/plugins`
+1. Clone the plugin into the plugin folder $ZSH_CUSTOM (Default is `~/.oh-my-zsh/custom/`)
 2. Add the plugin to the list of plugins to `.zshrc`
 
 ### Flatpak completion for Zsh
@@ -40,6 +40,6 @@ plugins+=(flatpak)
 ### zsh-autocomplete
 
 ```bash
-cd ~/.oh-my-zsh/custom/plugins
+cd $ZSH_CUSTOM/plugins
 git clone https://github.com/marlonrichert/zsh-autocomplete
 ```
