@@ -2,10 +2,10 @@
 
 ## Install zsh
 
-### opensuse
+### openSUSE
 
 ```bash
-zypper in zsh
+zypper install zsh
 ```
 
 ## Install Oh My Zsh
