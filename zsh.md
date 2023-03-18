@@ -27,7 +27,6 @@ The installation of a zsh plugin with ohmyzsh is done in two steps:
 ### Flatpak completion for Zsh
 
 [GitHub Project Site](https://github.com/bilelmoussaoui/flatpak-zsh-completion)
-1. Clone 
 ```
 cd $ZSH_CUSTOM/plugins
 git clone https://github.com/bilelmoussaoui/flatpak-zsh-completion flatpak
