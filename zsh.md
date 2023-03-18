@@ -20,8 +20,8 @@ sh install.sh
 
 ## zsh plugins
 
-The installation of a  zsh plugins with ohmyzsh is done in two steps:
-1. Clone the plugin into the plugin folder $ZSH_CUSTOM (Default is `~/.oh-my-zsh/custom/`)
+The installation of a zsh plugin with ohmyzsh is done in two steps:
+1. Clone the plugin into the plugin folder `$ZSH_CUSTOM` (Default is `~/.oh-my-zsh/custom/`)
 2. Add the plugin to the list of plugins to `.zshrc`
 
 ### Flatpak completion for Zsh
@@ -31,10 +31,6 @@ The installation of a  zsh plugins with ohmyzsh is done in two steps:
 ```
 cd $ZSH_CUSTOM/plugins
 git clone https://github.com/bilelmoussaoui/flatpak-zsh-completion flatpak
-```
-2. Add plugin `flatpak` to the plugin array in the `.zshrc`
-```
-plugins+=(flatpak)
 ```
 
 ### zsh-autocomplete
