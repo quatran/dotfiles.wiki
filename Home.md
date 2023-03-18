@@ -16,7 +16,7 @@ zypper install git stow
 Clone the dotfiles into the home folder
 
 ```
-git clone git@github.com:quatran/dotfiles.git 
+git clone https://github.com/quatran/dotfiles.git
 ```
 
 ## Usage
