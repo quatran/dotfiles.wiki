@@ -23,8 +23,10 @@ stow xfce
 ```
 
 
-### Export local dotfiles to dotfiles repo
+### Overwrite existing configuration with configuration from dotfile repo
 
 ```
+cd ~/dotfiles
 stow --adopt xfce
+git restore .
 ```
