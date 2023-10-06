@@ -2,7 +2,7 @@
 
 ## Install zsh
 
-### openSUSE
+openSUSE
 
 ```bash
 zypper install zsh
