@@ -2,14 +2,9 @@ Welcome to the dotfiles wiki!
 
 ## Requirements
 
-* git
-* stow
+* `git`
+* `stow`
 
-For openSUSE
-
-```
-zypper install git stow
-```
 
 ## First Usage
 
