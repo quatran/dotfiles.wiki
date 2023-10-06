@@ -8,9 +8,7 @@ openSUSE
 zypper install zsh
 ```
 
-## Install Oh My Zsh
-
-[Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh) is a zsh configuration manager
+## Install the zsh plugin manager Oh My Zsh
 
 ```bash
 wget https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh
