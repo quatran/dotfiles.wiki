@@ -30,3 +30,9 @@ cd ~/dotfiles
 stow --adopt xfce
 git restore .
 ```
+
+### Undo changes in the dotfile repo
+
+```
+git reset --hard
+```
